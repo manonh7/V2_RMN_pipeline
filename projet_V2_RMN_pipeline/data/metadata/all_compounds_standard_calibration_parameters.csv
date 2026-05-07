@@ -1,0 +1,16 @@
+
+compound,nmr_type,title,slope,intercept,r2,rmse,equation,n_points,status,signal_name,ppm_min,ppm_max,expected_protons
+Alanine,RMN Standard,Calibration curve of Alanine - RMN Standard,4.093893671087548,0.5946698405246824,0.9992370109726332,0.3797914688768026,y = 4.09389x + 0.59467,6,ok,selected_signal,1.18,1.68,3
+Arginine,RMN Standard,Calibration curve of Arginine - RMN Standard,7.426056649925158,-0.0158488198477408,0.9999165184296518,0.0506203420026927,y = 7.42606x + -0.0158488,7,ok,selected_signal,1.82,2.03,2
+Asparagine,RMN Standard,Calibration curve of Asparagine - RMN Standard,11.148702890711036,0.8852443348592214,0.8759393079394981,0.8156013320828374,y = 11.1487x + 0.885244,7,ok,selected_signal,2.84,2.96,2
+Aspartate,RMN Standard,Calibration curve of Aspartate - RMN Standard,14.939022629705688,0.3490485413590739,0.9377461472512756,0.4078213683893332,y = 14.939x + 0.349049,8,ok,selected_signal,2.81,2.89,2
+Glucose,RMN Standard,Calibration curve of Glucose - RMN Standard,20.644349443773702,0.0285900882037708,0.9999905156199416,0.1054021983033585,y = 20.6443x + 0.0285901,7,ok,selected_signal,3.19,3.31,1
+Glutamate,RMN Standard,Calibration curve of Glutamate - RMN Standard,9.128623391442638,0.6173048222445967,0.9629538203834936,0.6998783339875506,y = 9.12862x + 0.617305,7,ok,selected_signal,2.00,2.22,2
+Glutamine,RMN Standard,Calibration curve of Glutamine - RMN Standard,6.63168149343837,-0.0185186856294601,0.9999785689743756,0.026043102254557,y = 6.63168x + -0.0185187,7,ok,selected_signal,2.08,2.19,2
+Isoleucine,RMN Standard,Calibration curve of Isoleucine - RMN Standard,5.52657610567859,-0.0146732424678472,0.9999086591730558,0.0245578766190553,y = 5.52658x + -0.0146732,7,ok,selected_signal,0.97,1.05,3
+Lactate,RMN Standard,Calibration curve of Lactate - RMN Standard,4.770235362,-0.148437805,0.999932591,0.266126073,y = 4.770235362x + -0.148437805,7,ok,selected_signal,1.25,1.41,3
+Leucine,RMN Standard,Calibration curve of Leucine - RMN Standard,3.018312356103013,0.161088092545631,0.9971399723804156,0.0993093689786717,y = 3.01831x + 0.161088,6,ok,selected_signal,0.87,1.04,6
+Methionine,RMN Standard,Calibration curve of Methionine - RMN Standard,7.299098572270932,-0.0140594646272051,0.9997965412762304,0.0239841186721543,y = 7.2991x + -0.0140595,8,ok,selected_signal,2.58,2.72,3
+Phenylalanine,RMN Standard,Calibration curve of Phenylalanine - RMN Standard,51.1098486596648,-0.0225909701194528,0.9998595161102308,0.0188788522974778,y = 51.1098x + -0.022591,7,ok,selected_signal,7.32,7.35,1
+Tyrosine,RMN Standard,Calibration curve of Tyrosine - RMN Standard,8.773184677528658,-0.0044373352317541,0.999945689281243,0.0053174478898175,y = 8.77318x + -0.00443734,7,ok,selected_signal,6.86,6.93,2
+Valine,RMN Standard,Calibration curve of Valine - RMN Standard,4.909489618611738,-0.0081391430373292,0.9983669901441552,0.0647105481242344,y = 4.90949x + -0.00813914,8,ok,selected_signal,1.02,1.07,3

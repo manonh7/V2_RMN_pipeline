@@ -1,0 +1,13 @@
+data_dir: "data"
+results_dir: "results"
+
+plotting:
+  ref_target: 0.0
+  ref_guess: -3.0
+  ref_window: 0.4
+  peak_sign: "positive"
+  linewidth: 0.8
+  dpi: 300
+  hide_negative_intensities: true
+  tsp_integral_min: -0.05
+  tsp_integral_max: 0.05
